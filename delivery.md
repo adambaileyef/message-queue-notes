@@ -1,0 +1,4 @@
+# Delivery Guarantees
+- At-most-once
+- At-least-once
+- Exactly-once
